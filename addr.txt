@@ -1,0 +1,19 @@
+
+./test:     file format elf64-x86-64
+
+Contents of the .debug_line section:
+
+test.cpp:
+File name                        Line number    Starting address    View    Stmt
+test.cpp                                   3            0x401156               x
+test.cpp                                   4            0x401162               x
+test.cpp                                   4            0x401169               x
+test.cpp                                   5            0x40116b               x
+test.cpp                                   5            0x40117f               x
+test.cpp                                   4            0x401191               x
+test.cpp                                   4            0x401195               x
+test.cpp                                   7            0x40119b               x
+test.cpp                                   8            0x4011a0               x
+test.cpp                                   -            0x4011a2
+
+
