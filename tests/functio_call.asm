@@ -1,0 +1,8 @@
+PUSH 6
+CALL add10
+HALT
+
+add10:
+PUSH 10
+ADD
+RET

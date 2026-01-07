@@ -1,0 +1,51 @@
+; 2^5
+
+PUSH 2
+STORE 0
+
+PUSH 5
+STORE 1
+
+PUSH 1
+STORE 2
+
+outer:
+LOAD 1
+JZ end
+
+PUSH 0
+STORE 3
+
+LOAD 0
+STORE 4
+
+inner:
+LOAD 4
+JZ after_inner
+
+LOAD 3
+LOAD 2
+ADD
+STORE 3
+
+LOAD 4
+PUSH 1
+SUB
+STORE 4
+
+JMP inner
+
+after_inner:
+LOAD 3
+STORE 2
+
+LOAD 1
+PUSH 1
+SUB
+STORE 1
+
+JMP outer
+
+end:
+LOAD 2
+HALT

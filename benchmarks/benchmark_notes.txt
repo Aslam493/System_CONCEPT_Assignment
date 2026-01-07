@@ -1,0 +1,14 @@
+Benchmark Results (Ubuntu)
+
+Small benchmark (100 iterations)
+Time: 0.006 s
+
+Large benchmark (10,000 iterations)
+Time: 0.006 s
+
+Observation:
+Both benchmarks finished very quickly because the loop sizes are still
+small for a modern CPU. However, the large program executes many more
+instructions. As program size and instruction count keep increasing,
+execution time will eventually grow. This shows that performance of the
+VM depends on the number of executed instructions.

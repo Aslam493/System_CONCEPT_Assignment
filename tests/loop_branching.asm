@@ -1,0 +1,25 @@
+PUSH 8
+STORE 0       ; n
+
+PUSH 0
+STORE 1       ; sum
+
+loop:
+LOAD 0
+JZ end
+
+LOAD 1
+LOAD 0
+ADD
+STORE 1
+
+LOAD 0
+PUSH 1
+SUB
+STORE 0
+
+JMP loop
+
+end:
+LOAD 1
+HALT

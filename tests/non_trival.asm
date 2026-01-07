@@ -1,0 +1,28 @@
+PUSH 7
+STORE 0
+
+PUSH 6
+STORE 1
+
+PUSH 0
+STORE 2
+
+loop:
+LOAD 1
+JZ end
+
+LOAD 2
+LOAD 0
+ADD
+STORE 2
+
+LOAD 1
+PUSH 1
+SUB
+STORE 1
+
+JMP loop
+
+end:
+LOAD 2
+HALT
